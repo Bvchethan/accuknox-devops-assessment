@@ -17,3 +17,22 @@ Running Processes: 175
 =--------------------------------=
        MONITORING COMPLETED
 ---=============================--
+=================================
+       SYSTEM HEALTH REPORT
+=================================
+Date: Tue Dec 29 13:51:18 UTC 2026
+
+CPU Usage: 18%
+CPU Status: HEALTHY
+
+Memory Usage: 68%
+Memory Status: HEALTHY
+
+Disk Usage: 3%
+Disk Status: HEALTHY
+
+Running Processes: 175
+
+=--------------------------------=
+       MONITORING COMPLETED
+---=============================--
